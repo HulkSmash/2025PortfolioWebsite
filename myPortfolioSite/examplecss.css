@@ -1,0 +1,333 @@
+/* --- General Styles --- */
+body {
+    font-family: 'Inter', sans-serif; /* Modern, clean body font */
+    margin: 0;
+    line-height: 1.7;
+    background-color: #121212; /* Deep Charcoal/Near Black - Primary Background */
+    color: #F0F0F0; /* Crisp Off-White - Default text color */
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Poppins', sans-serif; /* Strong, modern headings */
+    color: #F0F0F0; /* Default headings text color (can be overridden) */
+    margin-bottom: 0.5em;
+    letter-spacing: 0.03em;
+}
+
+h1 { font-size: 2.5em; }
+h2 { font-size: 3em; }
+h3 { font-size: 2.2em; }
+h4 { font-size: 1.6em; }
+
+a {
+    color: #00FFFF; /* Electric Teal - Default link color */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #00E0E0; /* Slightly darker teal on hover */
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 8px; /* Slightly rounded for modern feel */
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn.primary-btn {
+    background-color: #00FFFF; /* Electric Teal */
+    color: #121212; /* Dark text for contrast */
+    border: 2px solid #00FFFF;
+}
+
+.btn.primary-btn:hover {
+    background-color: #00E0E0; /* Darker teal on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,255,255,0.4);
+}
+
+.btn.secondary-btn {
+    background-color: transparent;
+    color: #8A2BE2; /* Electric Violet/Magenta - Secondary Accent */
+    border: 2px solid #8A2BE2;
+}
+
+.btn.secondary-btn:hover {
+    background-color: #8A2BE2; /* Fill with violet on hover */
+    color: #F0F0F0; /* Light text on filled button */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(138,43,226,0.4);
+}
+
+
+/* --- Header --- */
+header {
+    background-color: rgba(0, 0, 0, 0.4); /* Slightly transparent dark */
+    padding: 15px 0;
+    border-bottom: 1px solid #334756; /* Muted Dark Teal/Slate border */
+    box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(5px); /* Modern frosted glass effect */
+}
+
+.logo {
+    color: #00FFFF; /* Electric Teal for logo */
+    float: left;
+    margin: 0;
+}
+
+header nav {
+    float: right;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-left: 40px; /* Generous spacing */
+}
+
+header nav ul li a {
+    color: #F0F0F0; /* Light text for nav links */
+    font-weight: 400;
+    font-size: 1.05em;
+}
+
+header nav ul li a:hover {
+    color: #8A2BE2; /* Electric Violet/Magenta on hover for nav */
+}
+
+header .container::after { /* Clearfix */
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background: linear-gradient(135deg, #121212 0%, #080808 100%); /* Subtle dark gradient */
+    text-align: center;
+    padding: 150px 20px 120px;
+    color: #F0F0F0;
+    border-bottom: 2px solid #334756; /* Muted Dark Teal border */
+}
+
+.hero-section h2 {
+    font-size: 3.8em;
+    color: #00FFFF; /* Electric Teal */
+    margin-bottom: 20px;
+    line-height: 1.1;
+    text-shadow: 0 0 15px rgba(0,255,255,0.6); /* Soft teal glow */
+}
+
+.hero-section p {
+    font-size: 1.4em;
+    margin-bottom: 50px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #A0A0A0; /* Light Gray for descriptive text */
+}
+
+/* --- Work Section --- */
+.work-section {
+    background-color: #0A0A0A; /* Slightly darker background for work section */
+    padding: 100px 20px;
+    border-bottom: 1px solid #334756;
+}
+
+.work-section h3 {
+    text-align: center;
+    font-size: 2.8em;
+    color: #8A2BE2; /* Electric Violet/Magenta for work section heading */
+    margin-bottom: 60px;
+    text-shadow: 0 0 10px rgba(138,43,226,0.5); /* Soft violet glow */
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+.project-card {
+    background-color: #1A1A1A; /* Slightly lighter dark for cards */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #334756; /* Muted Dark Teal border */
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,255,255,0.3); /* Teal glow on hover */
+    border-color: #00FFFF;
+}
+
+.project-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #222222;
+}
+
+.project-card h4 {
+    color: #00FFFF; /* Electric Teal for project titles */
+    padding: 20px 25px 10px;
+    margin: 0;
+}
+
+.project-card .tagline {
+    font-size: 0.95em;
+    color: #D0D0D0; /* Lighter gray for taglines */
+    padding: 0 25px 15px;
+}
+
+.project-card .tags {
+    padding: 0 25px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-card .tags span {
+    background-color: #334756; /* Muted Dark Teal/Slate for tags */
+    color: #F0F0F0;
+    font-size: 0.85em;
+    padding: 6px 12px;
+    border-radius: 5px;
+    opacity: 0.8;
+}
+
+.project-card .btn {
+    margin: 0 25px 25px;
+    width: calc(100% - 50px); /* Adjust width to fit padding */
+    text-align: center;
+    box-sizing: border-box; /* Include padding and border in width */
+}
+
+/* --- About Section --- */
+.about-section {
+    background-color: #121212; /* Primary background for about */
+    padding: 100px 20px;
+    border-top: 1px solid #334756;
+}
+
+.about-section h3 {
+    text-align: center;
+    font-size: 2.8em;
+    color: #00FFFF; /* Electric Teal for about heading */
+    margin-bottom: 50px;
+    text-shadow: 0 0 10px rgba(0,255,255,0.5);
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-content .profile-pic {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 4px solid #8A2BE2; /* Electric Violet/Magenta border */
+    box-shadow: 0 0 20px rgba(138,43,226,0.6); /* Violet glow */
+    flex-shrink: 0;
+}
+
+.about-content div {
+    flex-grow: 1;
+    min-width: 300px; /* Prevents text from being too narrow */
+}
+
+.about-content p {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    color: #D0D0D0;
+}
+
+
+/* --- Footer --- */
+footer {
+    background-color: #0A0A0A; /* Darker background for footer */
+    color: #A0A0A0; /* Light gray for footer text */
+    text-align: center;
+    padding: 25px 0;
+    font-size: 0.9em;
+    border-top: 1px solid #334756; /* Muted Dark Teal border */
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    h1 { font-size: 2em; }
+    h2 { font-size: 2.5em; }
+    h3 { font-size: 2em; }
+
+    header h1, header nav {
+        float: none;
+        text-align: center;
+    }
+
+    header nav ul li {
+        margin: 0 15px;
+    }
+
+    .hero-section {
+        padding: 100px 20px 80px;
+    }
+
+    .hero-section h2 {
+        font-size: 2.8em;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-content .profile-pic {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 { font-size: 1.8em; }
+    h2 { font-size: 2em; }
+    h3 { font-size: 1.8em; }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+
+    .project-card {
+        margin-bottom: 30px;
+    }
+}

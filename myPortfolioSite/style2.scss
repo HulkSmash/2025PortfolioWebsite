@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+$Green: #2EC4B6;
+$Orange: #FF9F1C;
+$Red: #E71D36;
+$Background: #011627;
+$White: #FDFFFC;
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-image: url(bkgd-image.svg), linear-gradient(#011627, #04508D);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: $White;
+    margin: 0;
+    padding: 0 64px;
+    max-height: 100vh;
+   
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 64px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    background-color: $Background;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto', sans-serif;
+    padding: 24px 24px;
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    padding: 64px;
+}
+
+button {
+     font-family: 'Roboto', sans-serif;
+    border: none;
+    padding: 16px;
+    border-radius: 32px;
+    color: $Background;
+    margin-top: 8px;
+    button:hover {
+        background-color: #2EC4B6;
+    }
+}  
+
+.navbar {
+    color: $White;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 60px;
+    }
+}
+    .nav-links {
+        list-style: none;
+        display: flex;
+        justify-content: right;
+        
+    
+    li a {
+        display: inline-block;
+        color: $White;
+        text-decoration: none;
+        padding: 15px;
+        transition: background-color 0.3s;
+    }
+    li a:hover {
+        background-color: #324352;
+        border-radius: 8px;
+    }
+    .active {
+        display: flex; /* Show menu list when active */
+        background-color: #324352;
+        border-radius: 8px;
+    }
+}
+
+.intro-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 120px;
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .lightbulb-svg {
+        display: inline-block;
+        margin-top: -10px;
+    }
+    .intro-header {
+        display: inline-block;
+        width: 50%;
+    }
+    h1 {
+        font-size: 4rem;
+        margin: -5px;
+    }
+    .green {
+        color: $Green;
+    }
+    .orange {
+        color: $Orange;
+    }
+    p {
+        width: 80%;
+    }
+
+}
+
+.Title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 32px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.case-study-section {
+
+    width: 100%;
+    h2 {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 2rem;
+    }
+    .container {
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+    }
+}
+.case-study-block {
+    justify-content: center;
+    align-items: center; 
+    padding: 24px 56px;
+    .bold {
+        font-family: 'Roboto', sans-serif;
+        font-weight: 600;
+    }
+    .light {
+        font-weight: 100;
+    }
+    .ghost-button {
+        border: $White;
+        background-color: none;
+        font-family: 'Roboto', sans-serif;
+    }
+}
+
+#costar {
+    width: 18%;
+    font-family: 'Roboto', sans-serif;
+    h2 {
+        color: $Red;
+    }
+}
+
+#carmax {
+    width: 18%;
+    font-family: 'Roboto', sans-serif;
+    h2 {
+        color: $Green;
+    }
+}
+#capital-one {
+    width: 18%;
+    font-family: 'Roboto', sans-serif;
+    h2 {
+        color: $Orange;
+    }
+}
+   

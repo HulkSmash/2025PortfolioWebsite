@@ -1,0 +1,437 @@
+/* Basic Resets & Global Styles */
+:root {
+    --primary-color: #6a0572; /* A deep, rich purple */
+    --secondary-color: #892cdc; /* A lighter, vibrant purple */
+    --accent-color: #d1baff; /* A very light purple for subtle highlights */
+    --text-color: #333;
+    --heading-color: #1a1a1a;
+    --background-light: #fdfdfd;
+    --background-dark: #f0f0f5;
+    --border-color: #e0e0e0;
+    --container-width: 1000px; /* Slightly wider container */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif; /* Modern, clean font */
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: #fff;
+    scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 25px; /* Slightly more padding */
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+h1, h2, h3 {
+    color: var(--heading-color);
+    font-weight: 700; /* Bolder headings */
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 3em; /* Larger headings */
+    text-align: center;
+    margin-bottom: 1.5em;
+    position: relative; /* For underline effect */
+    display: inline-block; /* To make underline fit content */
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 60px; /* Short underline */
+    height: 4px;
+    background-color: var(--primary-color);
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}
+
+
+.section-padding {
+    padding: 80px 0;
+}
+
+/* Full Height Sections (for Home, About, Contact) */
+.full-height-section {
+    min-height: calc(100vh - 80px); /* Full viewport height minus header height */
+    display: flex;
+    align-items: center; /* Vertically center content */
+    justify-content: center; /* Horizontally center content */
+    flex-direction: column; /* Stack content vertically */
+    text-align: center;
+}
+
+/* Header & Navigation */
+.site-header {
+    background-color: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-title {
+    font-size: 2em;
+    margin: 0;
+}
+
+.site-title a {
+    color: var(--heading-color);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin-left: 30px;
+}
+
+.main-nav a {
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 1.1em;
+    position: relative;
+    padding-bottom: 5px; /* Space for hover effect */
+}
+
+.main-nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    bottom: 0;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.main-nav a:hover::after,
+.main-nav a.active::after { /* Add active class for current page highlight */
+    width: 100%;
+}
+
+
+/* Buttons */
+.button {
+    display: inline-block;
+    padding: 15px 35px; /* Larger padding */
+    border-radius: 8px; /* Slightly more rounded */
+    font-weight: 600;
+    font-size: 1.1em;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.primary-button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: 2px solid var(--primary-color);
+}
+
+.primary-button:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    transform: translateY(-2px); /* Slight lift on hover */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.secondary-button {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+.secondary-button:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: var(--background-light);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-section h2 {
+    font-size: 4.5em; /* Very large hero heading */
+    margin-bottom: 0.2em;
+    line-height: 1;
+}
+
+.hero-section h2::after {
+    display: none; /* No underline for hero heading */
+}
+
+.hero-section .tagline {
+    font-size: 1.8em;
+    margin-bottom: 2em;
+    color: var(--secondary-color);
+    font-weight: 300; /* Lighter weight for tagline */
+}
+
+/* Portfolio Section */
+.portfolio-section {
+    background-color: #fff;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px; /* Larger gap */
+    margin-top: 50px;
+}
+
+.project-card {
+    background-color: var(--background-light);
+    border: 1px solid var(--border-color);
+    border-radius: 12px; /* More rounded corners */
+    padding: 35px;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08); /* Stronger shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden; /* Ensures shadow stays within bounds */
+}
+
+.project-card:hover {
+    transform: translateY(-10px); /* More pronounced lift */
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.project-card h3 {
+    margin-bottom: 12px;
+    font-size: 1.8em;
+    color: var(--primary-color);
+}
+.project-card p {
+    margin-bottom: 20px;
+    font-size: 1.05em;
+}
+
+
+/* About Section */
+.about-section {
+    background-color: var(--background-dark); /* Slightly darker background */
+}
+
+.about-content {
+    max-width: 800px;
+    text-align: center; /* Center content within its max-width */
+}
+
+.profile-photo {
+    width: 200px; /* Larger photo */
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 40px auto; /* More margin */
+    border: 6px solid var(--primary-color); /* Thicker border */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.about-content p {
+    margin-bottom: 1.5em; /* More spacing */
+    font-size: 1.1em;
+}
+
+.download-resume {
+    margin-top: 30px;
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: var(--background-light);
+}
+
+.contact-content {
+    max-width: 700px; /* Wider form area */
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Larger gap */
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 15px; /* Larger padding */
+    border: 1px solid var(--border-color);
+    border-radius: 8px; /* More rounded */
+    font-size: 1.1em;
+    background-color: #fff;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.05); /* Subtle inner shadow */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(106, 5, 114, 0.2); /* Focus glow */
+    outline: none;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.contact-form button {
+    cursor: pointer;
+    width: auto;
+    align-self: center;
+}
+
+.contact-info {
+    margin-top: 30px;
+    font-size: 1.2em;
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--heading-color);
+    color: #fff;
+    padding: 25px 0;
+    text-align: center;
+    font-size: 0.95em;
+}
+
+.site-footer a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    h2 {
+        font-size: 2.5em;
+    }
+    .hero-section h2 {
+        font-size: 3.5em;
+    }
+    .hero-section .tagline {
+        font-size: 1.5em;
+    }
+    .project-grid {
+        gap: 30px;
+    }
+    .section-padding {
+        padding: 60px 0;
+    }
+    .full-height-section {
+        min-height: auto; /* Allow sections to shrink on smaller screens */
+        padding-top: 80px; /* Ensure content is not too close to header */
+        padding-bottom: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .site-header .container {
+        flex-direction: column;
+    }
+
+    .main-nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-nav li {
+        margin: 0 12px 10px 12px;
+    }
+
+    h2 {
+        font-size: 2em;
+    }
+
+    .hero-section h2 {
+        font-size: 2.8em;
+    }
+
+    .hero-section .tagline {
+        font-size: 1.2em;
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .profile-photo {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-nav li {
+        margin: 0 8px 10px 8px;
+    }
+
+    h2 {
+        font-size: 1.8em;
+    }
+
+    .hero-section h2 {
+        font-size: 2.2em;
+    }
+
+    .hero-section .tagline {
+        font-size: 1em;
+    }
+
+    .project-card {
+        padding: 25px;
+    }
+
+    .button {
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+}

@@ -1,0 +1,107 @@
+:root {
+            --primary-color: #3498db;
+            --secondary-color: #2c3e50;
+            --text-color: #ecf0f1;
+            --breakpoint: 768px; /* Standard tablet breakpoint */
+        }
+
+        /* 1. Base Reset and Styling */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding-top: 60px; /* Space for fixed header */
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* 2. Navigation Bar (Desktop & Mobile Base) */
+        .navbar {
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            padding: 0 20px;
+            position: fixed; /* Keep the menu visible at all times */
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .navbar-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 60px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        /* 3. Navigation Links (Desktop) */
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li a {
+            display: block;
+            padding: 15px 20px;
+            transition: background-color 0.3s;
+        }
+
+        .nav-links li a:hover {
+            background-color: var(--primary-color);
+        }
+
+        /* 4. Mobile Toggle Button */
+        .menu-toggle {
+            display: none; /* Hide button by default on desktop */
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* 5. Mobile-Specific Styles (Media Query) */
+        @media (max-width: var(--breakpoint)) {
+            .menu-toggle {
+                display: block; /* Show button on mobile */
+            }
+
+            .nav-links {
+                /* Initially hide the menu list */
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                position: absolute;
+                top: 60px; /* Below the navbar */
+                left: 0;
+                background-color: var(--secondary-color);
+            }
+
+            .nav-links.active {
+                display: flex; /* Show menu list when active */
+                border-top: 1px solid var(--primary-color);
+            }
+
+            .nav-links li {
+                text-align: center;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            
+            .nav-links li:last-child {
+                border-bottom: none;
+            }
+
+            .nav-links li a {
+                padding: 15px;
+            }
+        }

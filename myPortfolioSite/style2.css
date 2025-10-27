@@ -1,0 +1,183 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+  font-family: "Roboto", sans-serif;
+  background-image: url(bkgd-image.svg), linear-gradient(#011627, #04508D);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  color: #FDFFFC;
+  margin: 0;
+  padding: 0 64px;
+  max-height: 100vh;
+}
+
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  font-size: 64px;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  background-color: #011627;
+  align-items: center;
+  justify-content: center;
+  font-family: "Roboto", sans-serif;
+  padding: 24px 24px;
+  width: 100%;
+}
+
+.container {
+  width: 100%;
+  padding: 64px;
+}
+
+button {
+  font-family: "Roboto", sans-serif;
+  border: none;
+  padding: 16px;
+  border-radius: 32px;
+  color: #011627;
+  margin-top: 8px;
+}
+button button:hover {
+  background-color: #2EC4B6;
+}
+
+.navbar {
+  color: #FDFFFC;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: right;
+}
+.nav-links li a {
+  display: inline-block;
+  color: #FDFFFC;
+  text-decoration: none;
+  padding: 15px;
+  transition: background-color 0.3s;
+}
+.nav-links li a:hover {
+  background-color: #324352;
+  border-radius: 8px;
+}
+.nav-links .active {
+  display: flex; /* Show menu list when active */
+  background-color: #324352;
+  border-radius: 8px;
+}
+
+.intro-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 120px;
+}
+.intro-section .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.intro-section .lightbulb-svg {
+  display: inline-block;
+  margin-top: -10px;
+}
+.intro-section .intro-header {
+  display: inline-block;
+  width: 50%;
+}
+.intro-section h1 {
+  font-size: 4rem;
+  margin: -5px;
+}
+.intro-section .green {
+  color: #2EC4B6;
+}
+.intro-section .orange {
+  color: #FF9F1C;
+}
+.intro-section p {
+  width: 80%;
+}
+
+.Title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  font-size: 32px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.case-study-section {
+  width: 100%;
+}
+.case-study-section h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 2rem;
+}
+.case-study-section .container {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.case-study-block {
+  justify-content: center;
+  align-items: center;
+  padding: 24px 56px;
+}
+.case-study-block .bold {
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+}
+.case-study-block .light {
+  font-weight: 100;
+}
+.case-study-block .ghost-button {
+  border: #FDFFFC;
+  background-color: none;
+  font-family: "Roboto", sans-serif;
+}
+
+#costar {
+  width: 18%;
+  font-family: "Roboto", sans-serif;
+}
+#costar h2 {
+  color: #E71D36;
+}
+
+#carmax {
+  width: 18%;
+  font-family: "Roboto", sans-serif;
+}
+#carmax h2 {
+  color: #2EC4B6;
+}
+
+#capital-one {
+  width: 18%;
+  font-family: "Roboto", sans-serif;
+}
+#capital-one h2 {
+  color: #FF9F1C;
+}
+
+/*# sourceMappingURL=style2.css.map */
