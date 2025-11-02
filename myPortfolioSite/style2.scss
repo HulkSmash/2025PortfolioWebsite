@@ -39,7 +39,7 @@ footer {
 
 .container {
     width: 100%;
-    padding: 64px;
+    
 }
 
 button {
@@ -136,7 +136,12 @@ button {
 
 .case-study-section {
 
-    width: 100%;
+    width: 87%;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    margin: auto;
+
     h2 {
         font-family: 'Montserrat', sans-serif;
         font-size: 2rem;
@@ -146,18 +151,23 @@ button {
         width: 100%;
         align-items: center;
         justify-content: center;
+        background-image: url(case-study-lines.png); 
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
     }
 }
 .case-study-block {
     justify-content: center;
     align-items: center; 
-    padding: 24px 56px;
+    padding: 24px 140px;
+    
     .bold {
         font-family: 'Roboto', sans-serif;
         font-weight: 600;
     }
     .light {
         font-weight: 100;
+        margin-top: -22px;
     }
     .ghost-button {
         border: $White;
@@ -169,6 +179,7 @@ button {
 #costar {
     width: 18%;
     font-family: 'Roboto', sans-serif;
+    margin-bottom: 200px;
     h2 {
         color: $Red;
     }
@@ -184,6 +195,7 @@ button {
 #capital-one {
     width: 18%;
     font-family: 'Roboto', sans-serif;
+    margin-top: 200px;
     h2 {
         color: $Orange;
     }
